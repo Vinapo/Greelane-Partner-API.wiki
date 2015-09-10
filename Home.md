@@ -74,6 +74,7 @@ POST /v1/partner
 * Parameters:
   * **action=create_lane_code**
   * **isbn**
+  * **batch_name**
 
 * Return values:
   * Activation code for ISBN
@@ -117,3 +118,21 @@ POST /v1/partner
 ```json
 {"code": "1A2C-3D4ZF-MN"}
 ```
+
+
+### Check code
+```
+POST /v1/partner
+```
+* Parameters:
+  * **action=check_code**
+  * **batch_name**
+
+
+* Return values:
+  * Activation code by batch_name
+```json
+{"code": "", "batch_name": "", "code_type": "", "code_data": "", "created_time": "", "expired_time": "", "code_usage": ""}
+```
+
+
