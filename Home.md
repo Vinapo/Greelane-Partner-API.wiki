@@ -92,7 +92,7 @@ POST /v1/partner
   * **duration** (Duration: 7d, 1m, 3m, 6m, 1y)
   * **back_count** (Free back issues number (1 to 1000))
   * **batch_name**
-  * **expired_time** Expire time of code
+  * **expired_time** Expire time of code (Optional)
 
 
 * Return values:
@@ -110,7 +110,7 @@ POST /v1/partner
   * **brand_id** 
   * **duration** (Duration: 7d, 1m, 3m, 6m, 1y)
   * **batch_name**
-  * **expired_time** Expire time of code
+  * **expired_time** Expire time of code (Optional)
 
 
 * Return values:
@@ -134,5 +134,4 @@ POST /v1/partner
 ```json
 {"code": "", "batch_name": "", "code_type": "", "code_data": "", "created_time": "", "expired_time": "", "code_usage": ""}
 ```
-
 
