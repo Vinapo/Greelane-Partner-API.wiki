@@ -1,13 +1,14 @@
 ## Get search result
 
-```
-   richanchor.com/alezaaSearcher/?f=json&q=nha&psize=20&request_id=1234567&u_id=
-```
+`richanchor.com/alezaaSearcher/?f=json&q=&psize=&request_id=&u_id=`
 
+```
 f: json/jsonp
 q: query
 request_id: client id for matching reponse record
+psize: page size (10,20...) 
 u_id: user_id (optional)
+```
 
 Return:
 ```
