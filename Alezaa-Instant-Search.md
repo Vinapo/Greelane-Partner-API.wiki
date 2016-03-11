@@ -1,4 +1,4 @@
-## Get search result
+## Instant Search
 
 `richanchor.com/alezaaSearcher/?f=json&q=&psize=&request_id=&u_id=`
 
@@ -38,4 +38,12 @@ Return:
 ]
 }
 
+```
+
+### Create link to Alezaa
+
+`https://read.alezaa.com/?sid=`
+
+```
+sid: get sid from search result: response.outputs[0].items[n].id
 ```
